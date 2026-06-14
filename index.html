@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sanidu Herath | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif !important;
+        }
+
+        @keyframes typing {
+            0%, 90%, 100% { width: 0; }
+            15%, 85% { width: 100%; }
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-gray-100 antialiased pt-20">
+
+    <!-- ================================================ HEADER & NAVIGATION ================================================ -->
+    <nav id="navbar" class="fixed top-0 left-0 w-full bg-black z-50 border-b border-gray-800 transition-transform duration-300 transform translate-y-0">
+        <div class="max-w-6xl mx-auto px-4 h-20 flex items-center justify-between">
+            <a href="#" class="hover:opacity-90 transition">
+                <img src="logo.png" alt="SANIDU.DEV" class="h-10 md:h-12 object-contain">
+            </a>
+            
+            <div class="hidden md:flex space-x-8 font-bold uppercase tracking-wider text-sm">
+                <a href="#about" class="text-gray-300 hover:text-blue-400 transition-colors duration-250">About</a>
+                <a href="#skills" class="text-gray-300 hover:text-blue-400 transition-colors duration-250">Skills</a>
+                <a href="#projects" class="text-gray-300 hover:text-blue-400 transition-colors duration-250">Projects</a>
+                <a href="#contact" class="text-gray-300 hover:text-blue-400 transition-colors duration-250">Contact</a>
+            </div>
+
+            <button id="menu-btn" class="md:hidden text-gray-300 hover:text-white focus:outline-none" aria-label="Toggle Menu">
+                <i class="fas fa-bars text-xl"></i>
+            </button>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-black border-b border-gray-800 px-4 pt-2 pb-4 space-y-3 rounded-b-2xl font-bold uppercase tracking-wider text-xs">
+            <a href="#about" class="block text-gray-300 hover:text-blue-400 transition">About</a>
+            <a href="#skills" class="block text-gray-300 hover:text-blue-400 transition">Skills</a>
+            <a href="#projects" class="block text-gray-300 hover:text-blue-400 transition">Projects</a>
+            <a href="#contact" class="block text-gray-300 hover:text-blue-400 transition">Contact</a>
+        </div>
+    </nav>
+
+    <!-- ================================================ HERO SECTION ================================================ -->
+    <section id="about" class="min-h-screen flex items-center justify-center pt-12 pb-12 px-4">
+        <div class="max-w-4xl mx-auto flex flex-col md:flex-row items-center justify-between gap-12 text-center md:text-left">
+            
+            <div class="max-w-xl order-2 md:order-1 flex flex-col items-center md:items-start">
+                <h1 class="text-4xl md:text-5xl font-extrabold mb-4 text-white leading-tight tracking-tight">
+                    <span class="relative inline-block overflow-hidden whitespace-nowrap animate-[typing_15s_steps(22)_infinite]">
+                        Hello , <br>I'm Sanidu Herath
+                    </span>
+                </h1>
+                <p class="text-lg md:text-xl text-gray-400 mb-8 leading-relaxed font-medium">
+                    A passionate Full-Stack Developer & AI Enthusiast from Sri Lanka. I love building practical web applications and smart AI solutions.
+                </p>
+                <div class="flex flex-wrap justify-center md:justify-start gap-4 font-bold">
+                    <a href="#projects" class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-xl transition dynamic-shadow shadow-lg shadow-blue-600/20 tracking-wide">
+                        View My Work
+                    </a>
+                    <a href="#contact" class="border border-gray-700 hover:border-gray-500 text-gray-300 px-6 py-3 rounded-xl transition tracking-wide">
+                        Contact Me
+                    </a>
+                </div>
+            </div>
+            
+            <div class="order-1 md:order-2 flex-shrink-0">
+                <div class="relative group">
+                    <div class="absolute -inset-1 bg-gradient-to-r from-blue-600 to-teal-500 rounded-3xl blur opacity-40 group-hover:opacity-60 transition duration-500"></div>
+                    <img src="1.png" alt="Sanidu Herath" class="relative rounded-3xl w-48 h-48 md:w-64 md:h-64 object-cover border-4 border-gray-900 shadow-2xl">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================================================ SKILLS SECTION ================================================ -->
+    <section id="skills" class="py-24 bg-gray-950 px-4">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="text-3xl font-extrabold text-center mb-4 text-white tracking-tight">Languages & Tools</h2>
+            <p class="text-gray-400 text-center mb-12 max-w-md mx-auto text-sm font-medium">Technologies and frameworks I use to bring ideas to life.</p>
+            
+            <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-4 md:gap-6 text-center">
+                <div class="p-5 bg-gray-900 rounded-2xl border border-gray-800 hover:border-blue-500/40 transition-all duration-300 transform hover:-translate-y-1">
+                    <i class="fab fa-js text-yellow-400 text-4xl mb-3"></i>
+                    <p class="text-sm font-bold tracking-wide">JavaScript</p>
+                </div>
+                <div class="p-5 bg-gray-900 rounded-2xl border border-gray-800 hover:border-blue-500/40 transition-all duration-300 transform hover:-translate-y-1">
+                    <i class="fab fa-python text-blue-400 text-4xl mb-3"></i>
+                    <p class="text-sm font-bold tracking-wide">Python</p>
+                </div>
+                <div class="p-5 bg-gray-900 rounded-2xl border border-gray-800 hover:border-blue-500/40 transition-all duration-300 transform hover:-translate-y-1">
+                    <i class="fab fa-php text-purple-400 text-4xl mb-3"></i>
+                    <p class="text-sm font-bold tracking-wide">PHP</p>
+                </div>
+                <div class="p-5 bg-gray-900 rounded-2xl border border-gray-800 hover:border-blue-500/40 transition-all duration-300 transform hover:-translate-y-1">
+                    <i class="fab fa-node-js text-green-500 text-4xl mb-3"></i>
+                    <p class="text-sm font-bold tracking-wide">Node.js</p>
+                </div>
+                <div class="p-5 bg-gray-900 rounded-2xl border border-gray-800 hover:border-blue-500/40 transition-all duration-300 transform hover:-translate-y-1">
+                    <i class="fas fa-database text-green-600 text-4xl mb-3"></i>
+                    <p class="text-sm font-bold tracking-wide">MongoDB</p>
+                </div>
+                <div class="p-5 bg-gray-900 rounded-2xl border border-gray-800 hover:border-blue-500/40 transition-all duration-300 transform hover:-translate-y-1">
+                    <i class="fas fa-server text-blue-500 text-4xl mb-3"></i>
+                    <p class="text-sm font-bold tracking-wide">MySQL</p>
+                </div>
+                <div class="p-5 bg-gray-900 rounded-2xl border border-gray-800 hover:border-blue-500/40 transition-all duration-300 transform hover:-translate-y-1">
+                    <i class="fab fa-html5 text-orange-500 text-4xl mb-3"></i>
+                    <p class="text-sm font-bold tracking-wide">HTML5</p>
+                </div>
+                <div class="p-5 bg-gray-900 rounded-2xl border border-gray-800 hover:border-blue-500/40 transition-all duration-300 transform hover:-translate-y-1">
+                    <i class="fab fa-css3-alt text-blue-500 text-4xl mb-3"></i>
+                    <p class="text-sm font-bold tracking-wide">CSS3</p>
+                </div>
+                <div class="p-5 bg-gray-900 rounded-2xl border border-gray-800 hover:border-blue-500/40 transition-all duration-300 transform hover:-translate-y-1">
+                    <i class="fab fa-java text-red-500 text-4xl mb-3"></i>
+                    <p class="text-sm font-bold tracking-wide">Java</p>
+                </div>
+                <div class="p-5 bg-gray-900 rounded-2xl border border-gray-800 hover:border-blue-500/40 transition-all duration-300 transform hover:-translate-y-1">
+                    <span class="text-blue-400 font-black text-3xl block mb-3 h-9 flex items-center justify-center">C</span>
+                    <p class="text-sm font-bold tracking-wide">C Language</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================================================ PROJECTS SECTION ================================================ -->
+    <section id="projects" class="py-24 px-4 max-w-6xl mx-auto">
+        <h2 class="text-3xl font-extrabold text-center mb-12 text-white tracking-tight">Featured Projects</h2>
+        <div class="grid md:grid-cols-2 gap-8">
+
+            <div class="bg-gray-950 p-6 rounded-3xl border border-gray-800 hover:border-gray-700 transition duration-300 flex flex-col justify-between shadow-xl">
+                <div>
+                    <div class="flex items-center space-x-3 mb-4">
+                        <span class="p-3 bg-blue-500/10 text-blue-500 rounded-xl text-xl"><i class="fas fa-microphone"></i></span>
+                        <h3 class="text-xl font-bold text-white tracking-wide">SANNY: AI Voice Assistant & Robotics</h3>
+                    </div>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-6 font-medium">
+                        An advanced voice-controlled AI assistant that bridges software and hardware. It answers queries using AI, automates OS tasks (opening apps, managing volume), and controls a physical Robotic Arm in real-time.
+                    </p>
+                </div>
+                <div>
+                    <div class="flex flex-wrap gap-2 mb-5 font-bold">
+                        <span class="text-xs bg-gray-900 px-3 py-1 rounded-full text-gray-400 border border-gray-800">JavaScript</span>
+                        <span class="text-xs bg-gray-900 px-3 py-1 rounded-full text-gray-400 border border-gray-800">Node.js</span>
+                        <span class="text-xs bg-gray-900 px-3 py-1 rounded-full text-gray-400 border border-gray-800">Arduino</span>
+                        <span class="text-xs bg-gray-900 px-3 py-1 rounded-full text-gray-400 border border-gray-800">C++</span>
+                    </div>
+                    <a href="https://github.com/Saniduherath2001/voice-assistant" target="_blank" rel="noopener noreferrer" class="text-blue-500 hover:text-blue-400 font-bold inline-flex items-center text-sm group">
+                        View Source <i class="fab fa-github ml-2 transform group-hover:scale-110 transition"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="bg-gray-950 p-6 rounded-3xl border border-gray-800 hover:border-gray-700 transition duration-300 flex flex-col justify-between shadow-xl">
+                <div>
+                    <div class="flex items-center space-x-3 mb-4">
+                        <span class="p-3 bg-green-500/10 text-green-500 rounded-xl text-xl"><i class="fas fa-dog"></i></span>
+                        <h3 class="text-xl font-bold text-white tracking-wide">Canine Skin Disease Detection</h3>
+                    </div>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-6 font-medium">
+                        A full-stack healthcare platform that uses machine learning to detect skin diseases in dogs and includes an integrated online pharmacy storefront for purchasing pet medicines easily.
+                    </p>
+                </div>
+                <div>
+                    <div class="flex flex-wrap gap-2 mb-5 font-bold">
+                        <span class="text-xs bg-gray-900 px-3 py-1 rounded-full text-gray-400 border border-gray-800">Python</span>
+                        <span class="text-xs bg-gray-900 px-3 py-1 rounded-full text-gray-400 border border-gray-800">React</span>
+                        <span class="text-xs bg-gray-900 px-3 py-1 rounded-full text-gray-400 border border-gray-800">Node.js</span>
+                        <span class="text-xs bg-gray-900 px-3 py-1 rounded-full text-gray-400 border border-gray-800">MongoDB</span>
+                    </div>
+                    <span class="text-gray-500 font-bold inline-flex items-center text-sm cursor-not-allowed">
+                        Private Repository <i class="fas fa-lock ml-2 text-gray-600 text-xs"></i>
+                    </span>
+                </div>
+            </div>
+
+            <div class="bg-gray-950 p-6 rounded-3xl border border-gray-800 hover:border-gray-700 transition duration-300 flex flex-col justify-between shadow-xl">
+                <div>
+                    <div class="flex items-center space-x-3 mb-4">
+                        <span class="p-3 bg-purple-500/10 text-purple-500 rounded-xl text-xl"><i class="fas fa-chart-bar"></i></span>
+                        <h3 class="text-xl font-bold text-white tracking-wide">AI Sentiment Analysis System</h3>
+                    </div>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-6 font-medium">
+                        A data science and NLP project focused on analyzing raw text inputs (like customer reviews) to accurately classify whether the emotional tone is positive, negative, or neutral.
+                    </p>
+                </div>
+                <div>
+                    <div class="flex flex-wrap gap-2 mb-5 font-bold">
+                        <span class="text-xs bg-gray-900 px-3 py-1 rounded-full text-gray-400 border border-gray-800">Python</span>
+                        <span class="text-xs bg-gray-900 px-3 py-1 rounded-full text-gray-400 border border-gray-800">Jupyter</span>
+                        <span class="text-xs bg-gray-900 px-3 py-1 rounded-full text-gray-400 border border-gray-800">NLP</span>
+                    </div>
+                    <a href="https://github.com/Saniduherath2001/sentiment_anlysis_project" target="_blank" rel="noopener noreferrer" class="text-blue-500 hover:text-blue-400 font-bold inline-flex items-center text-sm group">
+                        View Source <i class="fab fa-github ml-2 transform group-hover:scale-110 transition"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="bg-gray-950 p-6 rounded-3xl border border-gray-800 hover:border-gray-700 transition duration-300 flex flex-col justify-between shadow-xl">
+                <div>
+                    <div class="flex items-center space-x-3 mb-4">
+                        <span class="p-3 bg-orange-500/10 text-orange-500 rounded-xl text-xl"><i class="fas fa-map-marked-alt"></i></span>
+                        <h3 class="text-xl font-bold text-white tracking-wide">Travel Guide of Matale District</h3>
+                    </div>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-6 font-medium">
+                        A dynamic travel platform designed to help local and international tourists explore destinations, cultural sites, and travel information in the Matale district.
+                    </p>
+                </div>
+                <div>
+                    <div class="flex flex-wrap gap-2 mb-5 font-bold">
+                        <span class="text-xs bg-gray-900 px-3 py-1 rounded-full text-gray-400 border border-gray-800">PHP</span>
+                        <span class="text-xs bg-gray-900 px-3 py-1 rounded-full text-gray-400 border border-gray-800">MySQL</span>
+                        <span class="text-xs bg-gray-900 px-3 py-1 rounded-full text-gray-400 border border-gray-800">Tailwind</span>
+                    </div>
+                    <a href="https://github.com/Saniduherath2001/Travel-guide-of-matale-district" target="_blank" rel="noopener noreferrer" class="text-blue-500 hover:text-blue-400 font-bold inline-flex items-center text-sm group">
+                        View Source <i class="fab fa-github ml-2 transform group-hover:scale-110 transition"></i>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ================================================ CONTACT SECTION ================================================ -->
+    <section id="contact" class="py-24 bg-gray-950 px-4 text-center">
+        <div class="max-w-3xl mx-auto">
+            <h2 class="text-3xl font-extrabold mb-4 text-white tracking-tight">Get In Touch</h2>
+            <p class="text-gray-400 mb-8 max-w-lg mx-auto font-medium">
+                I'm always open to discussing new projects, open-source ideas, or opportunities. Drop me an email!
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center font-bold">
+                <a href="mailto:saniduherath2001@gmail.com" class="w-full sm:w-auto bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-xl transition inline-flex items-center justify-center shadow-lg shadow-blue-600/10 tracking-wide">
+                    <i class="fas fa-envelope mr-2"></i> saniduherath2001@gmail.com
+                </a>
+                <a href="https://github.com/Saniduherath2001" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto bg-gray-900 hover:bg-gray-800 border border-gray-800 text-white px-6 py-3 rounded-xl transition inline-flex items-center justify-center tracking-wide">
+                    <i class="fab fa-github mr-2"></i> GitHub Profile
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================================================ FOOTER ================================================ -->
+    <footer class="py-8 text-center text-sm text-gray-500 border-t border-gray-800 bg-black font-medium">
+        <p>&copy; 2026 Sanidu Herath. All rights reserved.</p>
+    </footer>
+
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        let lastScrollTop = 0;
+        const navbar = document.getElementById('navbar');
+
+        window.addEventListener('scroll', () => {
+            let scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+            
+            if (!mobileMenu.classList.contains('hidden')) return;
+
+            if (scrollTop > lastScrollTop && scrollTop > 80) {
+                navbar.classList.remove('translate-y-0');
+                navbar.classList.add('-translate-y-full');
+            } else {
+                navbar.classList.remove('-translate-y-full');
+                navbar.classList.add('translate-y-0');
+            }
+            lastScrollTop = scrollTop <= 0 ? 0 : scrollTop; 
+        }, { passive: true });
+    </script>
+</body>
+</html>
